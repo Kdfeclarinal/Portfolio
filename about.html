@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - Kein Daryle Eclarinal</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .glow-ring {
+        background: radial-gradient(
+          circle,
+          rgba(255, 0, 0, 0.3) 0%,
+          rgba(0, 0, 0, 0) 70%
+        );
+      }
+    </style>
+  </head>
+  <body class="bg-gray-900 text-white">
+    <!-- Navbar -->
+    <header class="flex justify-between items-center px-8 py-6">
+      <h1 class="text-xl font-bold">Kein Daryle Eclarinal</h1>
+      <nav class="space-x-6 text-sm">
+        <a href="index.html" class="hover:text-orange-500 transition">Home</a>
+        <a href="about.html" class="text-orange-500 transition">About</a>
+        <a href="projects.html" class="hover:text-orange-500 transition"
+          >Projects</a
+        >
+        <a href="contacts.html" class="hover:text-orange-500 transition"
+          >Contacts</a
+        >
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="flex flex-col lg:flex-row items-center justify-between px-8 lg:px-20 py-12 space-y-12 lg:space-y-0"
+    >
+      <!-- Text Left -->
+      <div class="lg:w-1/2 space-y-6">
+        <h2 class="text-3xl md:text-5xl font-bold">
+          <span class="text-gray-300">About</span><br />
+          <span class="text-white">Me</span>
+        </h2>
+        <h3 class="text-4xl font-extrabold text-white animate-pulse">
+          My Journey
+        </h3>
+        <p class="text-gray-300 leading-relaxed text-lg">
+          From capturing moments through photography to creating digital
+          experiences through code, my journey has been driven by a passion for
+          creation and innovation.
+        </p>
+      </div>
+
+      <!-- Image Right -->
+      <div class="relative lg:w-1/2 flex justify-center items-center">
+        <div
+          class="absolute w-[450px] h-[450px] rounded-full glow-ring z-0"
+        ></div>
+        <img
+          src="imgs/profile.png"
+          alt="Kein Daryle Eclarinal"
+          class="w-[300px] h-[300px] object-cover rounded-full z-10 shadow-lg shadow-red-500/20 transition duration-300 transform hover:scale-105"
+        />
+        <!-- Decorative Arrows -->
+        <div class="absolute left-0 text-orange-500 text-4xl">&#x2039;</div>
+        <div class="absolute right-0 text-orange-500 text-4xl">&#x203A;</div>
+      </div>
+    </section>
+
+    <!-- Skills Row -->
+    <section
+      class="flex flex-wrap justify-center gap-4 py-6 px-4 border-y border-gray-700"
+    >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >HTML5</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >CSS</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >JavaScript</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >Node.js</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >React</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >Git</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >Github</span
+      >
+    </section>
+
+    <!-- About Me Content -->
+    <section class="px-8 lg:px-20 py-16 flex flex-col lg:flex-row gap-12">
+      <!-- Left: Background Story -->
+      <div class="lg:w-1/2 space-y-8">
+        <div class="space-y-6">
+          <h3 class="text-2xl font-bold text-orange-500">My Background</h3>
+          <p class="text-gray-300 leading-relaxed">
+            My journey into software development began with photography. Through
+            the lens, I learned to see the world differently - focusing on
+            composition, lighting, and the perfect moment. This artistic
+            foundation taught me patience, attention to detail, and the
+            importance of creating something meaningful.
+          </p>
+          <p class="text-gray-300 leading-relaxed">
+            As I transitioned into software development, I discovered that
+            coding shares the same creative principles. Both require
+            problem-solving, iterative improvement, and a deep understanding of
+            user experience. My background in photography has given me a unique
+            perspective on design and user interface development.
+          </p>
+        </div>
+
+        <div class="space-y-6">
+          <h3 class="text-2xl font-bold text-orange-500">My Values</h3>
+          <div class="space-y-4">
+            <div class="flex items-start space-x-3">
+              <div class="w-2 h-2 bg-orange-500 rounded-full mt-2"></div>
+              <p class="text-gray-300">
+                Quality over quantity - every project deserves my best effort
+              </p>
+            </div>
+            <div class="flex items-start space-x-3">
+              <div class="w-2 h-2 bg-orange-500 rounded-full mt-2"></div>
+              <p class="text-gray-300">
+                Continuous learning - technology evolves, and so do I
+              </p>
+            </div>
+            <div class="flex items-start space-x-3">
+              <div class="w-2 h-2 bg-orange-500 rounded-full mt-2"></div>
+              <p class="text-gray-300">
+                User-centered design - creating experiences that matter
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Experience & Achievements -->
+      <div class="lg:w-1/2 space-y-8">
+        <div class="space-y-6">
+          <h3 class="text-2xl font-bold text-orange-500">Experience</h3>
+          <div class="space-y-6">
+            <div class="border-l-4 border-orange-500 pl-4">
+              <h4 class="text-lg font-semibold text-white">
+                Full-Stack Developer
+              </h4>
+              <p class="text-gray-400 text-sm">2020 - Present</p>
+              <p class="text-gray-300 mt-2">
+                Building complete web applications from frontend to backend,
+                focusing on modern technologies and best practices.
+              </p>
+            </div>
+            <div class="border-l-4 border-orange-500 pl-4">
+              <h4 class="text-lg font-semibold text-white">UI/UX Designer</h4>
+              <p class="text-gray-400 text-sm">2018 - 2020</p>
+              <p class="text-gray-300 mt-2">
+                Creating intuitive user interfaces and seamless user
+                experiences, leveraging my background in visual design.
+              </p>
+            </div>
+            <div class="border-l-4 border-orange-500 pl-4">
+              <h4 class="text-lg font-semibold text-white">Photographer</h4>
+              <p class="text-gray-400 text-sm">2015 - 2018</p>
+              <p class="text-gray-300 mt-2">
+                Professional photography experience that taught me composition,
+                lighting, and the art of capturing perfect moments.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg p-6">
+          <h4 class="text-lg font-semibold text-white mb-4">
+            Key Achievements
+          </h4>
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div>
+              <p class="text-2xl font-bold text-orange-500">120+</p>
+              <p class="text-sm text-gray-400">Projects Completed</p>
+            </div>
+            <div>
+              <p class="text-2xl font-bold text-orange-500">95%</p>
+              <p class="text-sm text-gray-400">Client Satisfaction</p>
+            </div>
+            <div>
+              <p class="text-2xl font-bold text-orange-500">10+</p>
+              <p class="text-sm text-gray-400">Years Experience</p>
+            </div>
+            <div>
+              <p class="text-2xl font-bold text-orange-500">50+</p>
+              <p class="text-sm text-gray-400">Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

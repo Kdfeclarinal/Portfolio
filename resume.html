@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume - Kein Daryle Eclarinal</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .glow-ring {
+        background: radial-gradient(
+          circle,
+          rgba(255, 0, 0, 0.3) 0%,
+          rgba(0, 0, 0, 0) 70%
+        );
+      }
+    </style>
+  </head>
+  <body class="bg-gray-900 text-white">
+    <!-- Navbar -->
+    <header class="flex justify-between items-center px-8 py-6">
+      <h1 class="text-xl font-bold">Kein Daryle Eclarinal</h1>
+      <nav class="space-x-6 text-sm">
+        <a href="index.html" class="hover:text-orange-500 transition">Home</a>
+        <a href="about.html" class="hover:text-orange-500 transition">About</a>
+        <a href="projects.html" class="hover:text-orange-500 transition"
+          >Projects</a
+        >
+        <a href="contacts.html" class="hover:text-orange-500 transition"
+          >Contacts</a
+        >
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="flex flex-col lg:flex-row items-center justify-between px-8 lg:px-20 py-12 space-y-12 lg:space-y-0"
+    >
+      <!-- Text Left -->
+      <div class="lg:w-1/2 space-y-6">
+        <h2 class="text-3xl md:text-5xl font-bold">
+          <span class="text-gray-300">My</span><br />
+          <span class="text-white">Resume</span>
+        </h2>
+        <h3 class="text-4xl font-extrabold text-white animate-pulse">
+          Experience & Skills
+        </h3>
+        <p class="text-gray-300 leading-relaxed text-lg">
+          A comprehensive overview of my professional journey, technical
+          expertise, and achievements in software development.
+        </p>
+      </div>
+
+      <!-- Image Right -->
+      <div class="relative lg:w-1/2 flex justify-center items-center">
+        <div
+          class="absolute w-[450px] h-[450px] rounded-full glow-ring z-0"
+        ></div>
+        <img
+          src="imgs/profile.png"
+          alt="Kein Daryle Eclarinal"
+          class="w-[300px] h-[300px] object-cover rounded-full z-10 shadow-lg shadow-red-500/20 transition duration-300 transform hover:scale-105"
+        />
+        <!-- Decorative Arrows -->
+        <div class="absolute left-0 text-orange-500 text-4xl">&#x2039;</div>
+        <div class="absolute right-0 text-orange-500 text-4xl">&#x203A;</div>
+      </div>
+    </section>
+
+    <!-- Skills Row -->
+    <section
+      class="flex flex-wrap justify-center gap-4 py-6 px-4 border-y border-gray-700"
+    >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >HTML5</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >CSS</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >JavaScript</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >Node.js</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >React</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >Git</span
+      >
+      <span
+        class="px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition"
+        >Github</span
+      >
+    </section>
+
+    <!-- Resume Content -->
+    <section class="px-8 lg:px-20 py-16">
+      <div class="max-w-6xl mx-auto">
+        <!-- Personal Info -->
+        <div class="bg-gray-800 rounded-lg p-8 mb-8">
+          <div class="flex flex-col lg:flex-row items-center justify-between">
+            <div class="text-center lg:text-left mb-6 lg:mb-0">
+              <h3 class="text-2xl font-bold text-white mb-2">
+                Kein Daryle Eclarinal
+              </h3>
+              <p class="text-orange-500 text-lg">
+                Full-Stack Software Developer
+              </p>
+              <p class="text-gray-300 mt-2">Manila, Philippines</p>
+            </div>
+            <div class="text-center lg:text-right">
+              <p class="text-gray-300">kein.eclarinal@example.com</p>
+              <p class="text-gray-300">+1 (555) 123-4567</p>
+              <p class="text-gray-300">linkedin.com/in/keineclarinal</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two Column Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Left Column -->
+          <div class="space-y-8">
+            <!-- Education -->
+            <div class="bg-gray-800 rounded-lg p-6">
+              <h3 class="text-xl font-bold text-orange-500 mb-4">Education</h3>
+              <div class="space-y-4">
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    Bachelor of Science in Computer Science
+                  </h4>
+                  <p class="text-gray-400 text-sm">
+                    University of the Philippines
+                  </p>
+                  <p class="text-gray-400 text-sm">2015 - 2019</p>
+                  <p class="text-gray-300 mt-2">
+                    Graduated with honors. Specialized in software engineering
+                    and web development.
+                  </p>
+                </div>
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    Web Development Certification
+                  </h4>
+                  <p class="text-gray-400 text-sm">freeCodeCamp</p>
+                  <p class="text-gray-400 text-sm">2020</p>
+                  <p class="text-gray-300 mt-2">
+                    Full-stack web development certification covering modern
+                    technologies.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="bg-gray-800 rounded-lg p-6">
+              <h3 class="text-xl font-bold text-orange-500 mb-4">
+                Technical Skills
+              </h3>
+              <div class="space-y-4">
+                <div>
+                  <h4 class="text-lg font-semibold text-white mb-2">
+                    Frontend Development
+                  </h4>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >HTML5</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >CSS3</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >JavaScript</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >React</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >TypeScript</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >Tailwind CSS</span
+                    >
+                  </div>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-white mb-2">
+                    Backend Development
+                  </h4>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >Node.js</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >Express.js</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >Python</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >MongoDB</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >PostgreSQL</span
+                    >
+                  </div>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-white mb-2">
+                    Tools & Others
+                  </h4>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >Git</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >GitHub</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >Docker</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >AWS</span
+                    >
+                    <span class="px-3 py-1 bg-gray-700 rounded-full text-sm"
+                      >Figma</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="space-y-8">
+            <!-- Experience -->
+            <div class="bg-gray-800 rounded-lg p-6">
+              <h3 class="text-xl font-bold text-orange-500 mb-4">
+                Work Experience
+              </h3>
+              <div class="space-y-6">
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    Senior Full-Stack Developer
+                  </h4>
+                  <p class="text-gray-400 text-sm">TechCorp Inc.</p>
+                  <p class="text-gray-400 text-sm">2022 - Present</p>
+                  <ul class="text-gray-300 mt-2 space-y-1 text-sm">
+                    <li>• Led development of enterprise web applications</li>
+                    <li>
+                      • Mentored junior developers and conducted code reviews
+                    </li>
+                    <li>• Implemented CI/CD pipelines and DevOps practices</li>
+                    <li>• Reduced application load time by 40%</li>
+                  </ul>
+                </div>
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    Frontend Developer
+                  </h4>
+                  <p class="text-gray-400 text-sm">Digital Solutions Ltd.</p>
+                  <p class="text-gray-400 text-sm">2020 - 2022</p>
+                  <ul class="text-gray-300 mt-2 space-y-1 text-sm">
+                    <li>• Built responsive user interfaces with React</li>
+                    <li>• Collaborated with UX/UI designers</li>
+                    <li>• Optimized website performance and accessibility</li>
+                    <li>• Developed reusable component libraries</li>
+                  </ul>
+                </div>
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    Junior Developer
+                  </h4>
+                  <p class="text-gray-400 text-sm">StartupXYZ</p>
+                  <p class="text-gray-400 text-sm">2019 - 2020</p>
+                  <ul class="text-gray-300 mt-2 space-y-1 text-sm">
+                    <li>• Developed features for web applications</li>
+                    <li>• Fixed bugs and improved code quality</li>
+                    <li>• Participated in agile development processes</li>
+                    <li>• Learned modern development practices</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="bg-gray-800 rounded-lg p-6">
+              <h3 class="text-xl font-bold text-orange-500 mb-4">
+                Certifications
+              </h3>
+              <div class="space-y-4">
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    AWS Certified Developer
+                  </h4>
+                  <p class="text-gray-400 text-sm">Amazon Web Services</p>
+                  <p class="text-gray-400 text-sm">2023</p>
+                </div>
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    React Developer Certification
+                  </h4>
+                  <p class="text-gray-400 text-sm">Meta</p>
+                  <p class="text-gray-400 text-sm">2022</p>
+                </div>
+                <div class="border-l-4 border-orange-500 pl-4">
+                  <h4 class="text-lg font-semibold text-white">
+                    MongoDB Database Administrator
+                  </h4>
+                  <p class="text-gray-400 text-sm">MongoDB University</p>
+                  <p class="text-gray-400 text-sm">2021</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Download Section -->
+        <div class="text-center mt-12">
+          <a
+            href="#"
+            class="bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 inline-block"
+          >
+            Download PDF Resume
+          </a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

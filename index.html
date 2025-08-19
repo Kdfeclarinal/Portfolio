@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eclarinal - Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .glow-ring {
+        background: radial-gradient(
+          circle,
+          rgba(255, 0, 0, 0.3) 0%,
+          rgba(0, 0, 0, 0) 70%
+        );
+      }
+    </style>
+    <script src="js/index.js" defer></script>
+  </head>
+  <body class="bg-gray-900 text-white">
+    <!-- Navbar -->
+    <header class="flex justify-between items-center px-8 py-6">
+      <h1 class="text-xl font-bold">Kein Daryle Eclarinal</h1>
+      <nav class="space-x-6 text-sm">
+        <a href="index.html" class="hover:text-orange-500 transition">Home</a>
+        <a href="about.html" class="hover:text-orange-500 transition">About</a>
+        <a href="projects.html" class="hover:text-orange-500 transition"
+          >Projects</a
+        >
+        <a href="contacts.html" class="hover:text-orange-500 transition"
+          >Contacts</a
+        >
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="flex flex-col lg:flex-row items-center justify-between px-8 lg:px-20 py-12 space-y-12 lg:space-y-0"
+    >
+      <!-- Text Left -->
+      <div class="lg:w-1/2 space-y-6">
+        <h2 class="text-3xl md:text-5xl font-bold">
+          <span class="text-gray-300">Hello.</span><br />
+          I’m <span class="text-white">Kein</span>
+        </h2>
+        <h3 class="text-4xl font-extrabold text-white animate-pulse">
+          Software Developer
+        </h3>
+        <div class="flex space-x-4 mt-4">
+          <button
+            onclick="openModal()"
+            class="bg-orange-500 hover:bg-orange-600 px-6 py-2 rounded-lg font-semibold transition shadow-md hover:shadow-orange-400"
+          >
+            Got a project?
+          </button>
+          <a
+            href="resume.html"
+            class="border border-white px-6 py-2 rounded-lg hover:bg-white hover:text-black transition font-semibold inline-block"
+          >
+            My resume
+          </a>
+        </div>
+      </div>
+
+      <!-- Image Right -->
+      <div class="relative lg:w-1/2 flex justify-center items-center">
+        <div
+          class="absolute w-[450px] h-[450px] rounded-full glow-ring z-0"
+        ></div>
+        <img
+          src="imgs/profile.png"
+          alt="Jensen"
+          class="w-[300px] h-[300px] object-cover rounded-full z-10 shadow-lg shadow-red-500/20 transition duration-300 transform hover:scale-105"
+        />
+        <!-- Decorative Arrows -->
+        <div class="absolute left-0 text-orange-500 text-4xl">&#x2039;</div>
+        <div class="absolute right-0 text-orange-500 text-4xl">&#x203A;</div>
+      </div>
+    </section>
+
+    <!-- Skills Row -->
+    <section
+      class="flex flex-wrap justify-center gap-4 py-6 px-4 border-y border-gray-700"
+    >
+      <button
+        class="skill-btn px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition cursor-pointer"
+      >
+        HTML5
+      </button>
+      <button
+        class="skill-btn px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition cursor-pointer"
+      >
+        CSS
+      </button>
+      <button
+        class="skill-btn px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition cursor-pointer"
+      >
+        JavaScript
+      </button>
+      <button
+        class="skill-btn px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition cursor-pointer"
+      >
+        Node.js
+      </button>
+      <button
+        class="skill-btn px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition cursor-pointer"
+      >
+        React
+      </button>
+      <button
+        class="skill-btn px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition cursor-pointer"
+      >
+        Git
+      </button>
+      <button
+        class="skill-btn px-4 py-2 bg-gray-800 rounded-full hover:bg-orange-500 transition cursor-pointer"
+      >
+        Github
+      </button>
+    </section>
+
+    <!-- About Me Section -->
+    <section
+      id="aboutSection"
+      class="px-8 lg:px-20 py-16 flex flex-col lg:flex-row gap-12"
+    >
+      <!-- Left: Icons and Services -->
+      <div class="lg:w-1/2 space-y-10">
+        <div class="flex items-center space-x-4">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/609/609803.png"
+            class="w-10 h-10"
+            alt="Website Dev"
+          />
+          <span class="text-lg font-semibold">Website Development</span>
+        </div>
+        <div class="flex items-center space-x-4">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/3048/3048122.png"
+            class="w-10 h-10"
+            alt="App Dev"
+          />
+          <span class="text-lg font-semibold">App Development</span>
+        </div>
+        <div class="flex items-center space-x-4">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/3409/3409566.png"
+            class="w-10 h-10"
+            alt="Hosting"
+          />
+          <span class="text-lg font-semibold">Website Hosting</span>
+        </div>
+      </div>
+
+      <!-- Right: About Me Content -->
+      <div id="skillDetail" class="lg:w-1/2 space-y-6">
+        <h3 class="text-2xl font-bold">About me</h3>
+        <p class="text-gray-300 leading-relaxed">
+          I started my software journey from photography. Through that, I
+          learned to love the process of creating from scratch. Since then, this
+          has led me to software development as it fulfills my love for learning
+          and building things.
+        </p>
+        <div class="flex flex-wrap gap-8 text-center mt-6">
+          <div>
+            <p class="text-2xl font-bold text-orange-500">120+</p>
+            <p class="text-sm text-gray-400">Completed Projects</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-orange-500">95%</p>
+            <p class="text-sm text-gray-400">Client Satisfaction</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-orange-500">10+</p>
+            <p class="text-sm text-gray-400">Years of Experience</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div
+      id="projectModal"
+      class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50"
+    >
+      <div class="bg-gray-800 rounded-lg p-8 max-w-md w-full mx-4 relative">
+        <button
+          onclick="closeModal()"
+          class="absolute top-4 right-4 text-gray-400 hover:text-white text-2xl"
+        >
+          &times;
+        </button>
+        <h3 class="text-2xl font-bold mb-6 text-white">Start a Project</h3>
+        <form class="space-y-4">
+          <div>
+            <label
+              for="name"
+              class="block text-sm font-medium text-gray-300 mb-2"
+              >Name</label
+            >
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              class="w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-orange-500"
+            />
+          </div>
+          <div>
+            <label
+              for="email"
+              class="block text-sm font-medium text-gray-300 mb-2"
+              >Email</label
+            >
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              class="w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-orange-500"
+            />
+          </div>
+          <div>
+            <label
+              for="message"
+              class="block text-sm font-medium text-gray-300 mb-2"
+              >Message</label
+            >
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              required
+              class="w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-orange-500 resize-none"
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="w-full bg-orange-500 hover:bg-orange-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-300"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
